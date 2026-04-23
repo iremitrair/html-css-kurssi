@@ -1,0 +1,181 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.flexbox1 {
+    display: flex;
+    flex-direction: row;
+    margin: 0 0 5px 0;
+}
+
+.flexbox2 {
+    display: flex;
+    flex-direction: row;
+    margin: 0 0 5px 0;
+}
+
+.flexbox3 {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0 0 5px 0;
+}
+
+.flexbox4 {
+    align-items: center;
+    border: 1px solid gray;
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+    justify-content: space-between;
+    margin: 0 0 5px 0;
+}
+
+.flexbox5 {
+    border: 1px solid gray;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 5px 0;
+    padding: 5px;
+}
+
+.flexbox6 {
+    display: flex;
+    flex-direction: column;
+    margin: 0 0 5px 0;
+}
+
+.flexbox7 {
+    align-items: center;
+    background-color: rgb(150, 79, 216);
+    display: flex;
+    flex-direction: row;
+    height: 50px;
+    margin: 0 0 5px 0;
+}
+
+.blue {
+    background-color: lightblue;
+}
+
+.flex1 {
+    flex: 1;
+}
+
+.menu-box {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+}
+
+.menu-item {
+    padding: 5px;
+}
+
+.menu-number {
+    background-color: rgb(51, 128, 221);
+    border: none;
+    border-radius: 40px;
+    color: white;
+    text-align: center;
+    padding: 4px 12px;
+}
+
+.pink {
+    background-color: lightpink;
+}
+
+.profile {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.profile-photo {
+    padding: 5px;
+}
+
+.profile-photo img {
+    aspect-ratio: 1;
+    border: none;
+    border-radius: 100%;
+    object-fit: cover;
+    width: 50px;
+}
+
+.info {
+    flex: 1;
+    margin: 0 0 0 10px;
+}
+
+.name {
+    font-weight: bold;
+}
+
+.description {
+    color: gray;
+    font-size: 14px;
+}
+
+.popularity {
+    color: gray;
+    font-size: 12px;
+}
+
+.follow button {
+    background-color:  rgb(51, 128, 221);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    padding: 6px 12px;
+}
+
+.home {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    margin: 0 0 0 10px;
+    width: 80px;
+}
+
+.search {
+    color: white;
+    flex: 1;
+    min-width: 100px;
+}
+
+.search input {
+    border: none;
+    border-radius: 50px;
+    font-size: 14px;
+    padding: 4px 4px 4px 10px;
+    width: 85%;
+}
+
+.download {
+    color: white;
+    margin: 0 10px 0 0;
+}
+
+.download button {  
+    background-color: rgb(150, 79, 216);
+    border: 1px solid white;
+    color: white;
+    font-size: 14px;
+    padding: 6px 8px;
+}
+
+.w50 {
+    width: 50px;
+}
+
+.w75 {
+    width: 75px;
+}
+
+.w100 {
+    width: 100px;
+}

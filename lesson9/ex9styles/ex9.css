@@ -1,0 +1,163 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+div {
+    display: inline-block;
+    margin: 0 10px 0 0;
+}
+
+.div1 {
+    background-color: red;
+    height: 50px;
+    width: 50px;
+}
+
+.div2 {
+    background-color: green;
+    border-radius: 50px;
+    height: 50px;
+    width: 50px;
+}
+
+.div3 {
+    border: 1px solid;
+    border-color: gray;
+    margin: 0 10px 10px 0;
+    padding: 10px;
+}
+
+.div4 {
+    background-color: rgb(43, 43, 43);
+    margin: 0 0 10px 0;
+    padding: 15px;
+    width: 325px;
+}
+
+.install-prompt {
+    color: rgb(236, 236, 236);
+    font-size: 20px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+}
+
+.youtube-music-desc {
+    color: gray;
+    font-size: 14px;
+    margin: 0 0 0 0;
+}
+
+.div5 {
+    border: none;
+    border-radius: 5px;
+    box-shadow: 1px 1px 2px 1px rgb(173, 173, 173);
+    margin: 0 0 10px 0;
+    padding: 5px 15px;
+}
+
+.circle {
+    border-radius: 142px;
+    height: 142px;
+    object-fit: cover;
+    width: 142px;
+}
+
+#twitter-img {
+    height: 50px;
+    margin: 0 0 0 0;
+    vertical-align: middle;
+    width: 50px;
+}
+
+.twitter-input {
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 0 5px;
+    vertical-align: middle;
+    width: 200px;
+}
+
+.twitter-input::placeholder {
+    color: rgb(153, 153, 153);
+}
+
+.twitter-button {
+    background-color: rgb(70, 178, 237);
+    border: none;
+    border-radius: 18px;
+    color: white;
+    font-weight: 600;
+    padding: 8px 12px;
+    vertical-align: middle;
+}
+
+.cat-insta {
+    margin: 5px;
+    padding: 5px;
+}
+
+.div6 {
+    box-shadow: 1px 1px 3px 1px rgb(173, 173, 173);
+    display: inline-block;
+    margin: 10px 0 10px 0;
+    width: 125px;
+}
+
+.square {
+    height: 125px;
+    object-fit: cover;
+    width: 125px;
+}
+
+.animal-name {
+    font-size: 10px;
+    font-weight: bold;
+    margin: 0 0 0 0;
+    padding: 0 5px;
+}
+
+.friends {
+    color: gray;
+    font-size: 8px;
+    margin: 0 0 0 0;
+    padding: 1px 0 3px 5px;
+}
+
+.add-friend-button {
+    background-color: rgb(70, 125, 219);
+    border: none;
+    border-radius: 2px;
+    color: white;
+    font-size: 10px;
+    margin: 0 0 5px 5px;
+    padding: 4px 10px;
+}
+
+.div7 {
+    text-align: center;
+    padding: 10px;
+    width: 500px;
+}
+
+.google-logo {
+    display: inline-block;
+    height: 75px;
+}
+
+.shadow-input {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 1px 1px 5px 1px rgb(209, 209, 209);
+    height: 35px;
+    margin: 0 0 20px 0;
+    padding: 0 0 0 10px;
+    width: 400px;
+}
+
+.google-button {
+    border: none;
+    font-size: 10px;
+    margin: 0 0 10px 0;
+    padding: 5px 15px;
+}

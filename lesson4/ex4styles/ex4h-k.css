@@ -1,0 +1,46 @@
+button {
+    margin: 5px;
+    padding: 8px 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    padding: 8px 2px;
+    cursor: pointer;
+}
+
+.strech {
+    transition: padding 0.2s;
+}
+
+.strech:hover {
+    padding: 16px 30px;
+}
+
+.shadow {
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.3);
+    transition: 
+        box-shadow 0.15s,
+        margin 0.15s
+    ;
+}
+
+.shadow:active {
+    box-shadow: none;
+    margin: 10px 0px 0px 10px;
+}
+
+.together {
+    transition:
+        margin 0.15s,
+        padding 0.15s
+    ;
+}
+
+.together:hover {
+    margin: 0px;
+    padding: 8px 15px;
+}

@@ -1,0 +1,36 @@
+.flexbox {
+    display: flex;
+    flex-direction: row;
+    margin: 10px 0 0 0;
+}
+
+.flexbox2 {
+    display: flex;
+    flex-direction: row;
+    margin: 10px 0 0 0;
+}
+
+.flexbox3 {
+    display: flex;
+    flex-direction: row;
+    margin: 10px 0 0 0; 
+}
+
+.px100 {
+    width: 100px;
+}
+
+.flex1 {
+    flex: 1;
+}
+
+.flex2 {
+    flex: 2;
+}
+
+.blue {
+    background-color: lightblue;
+}
+.pink {
+    background-color: lightpink;
+}

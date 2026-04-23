@@ -1,0 +1,59 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.cat-insta {
+    margin: 5px;
+    padding: 5px;
+}
+
+.div6 {
+    box-shadow: 1px 1px 3px 1px rgb(173, 173, 173);
+    display: inline-block;
+    margin: 10px 0 10px 0;
+    width: 125px;
+}
+
+.square {
+    height: 125px;
+    object-fit: cover;
+    width: 125px;
+}
+
+.animal-name {
+    font-size: 10px;
+    font-weight: bold;
+    margin: 0 0 0 0;
+    padding: 0 5px;
+}
+
+.friends {
+    color: gray;
+    font-size: 8px;
+    vertical-align: middle;
+    padding: 0 0 0 4px;
+}
+
+.profile-pic {
+    border-radius: 16px;
+    display: inline-block;
+    height: 16px;
+    object-fit: cover;
+    vertical-align: middle;
+    width: 16px;
+}
+
+.mutuals {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.add-friend-button {
+    background-color: rgb(70, 125, 219);
+    border: none;
+    border-radius: 2px;
+    color: white;
+    font-size: 10px;
+    margin: 0 0 5px 4px;
+    padding: 4px 10px;
+}

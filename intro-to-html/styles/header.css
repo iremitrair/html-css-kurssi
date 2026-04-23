@@ -1,0 +1,168 @@
+.header {
+    align-items: center;
+    background-color: white;
+    border-bottom: 1px solid rgb(222, 222, 222);
+    display: flex;
+    flex-direction: row;
+    height: 57px;
+    justify-content: space-between;
+    left: 0;
+    margin: 0 0 20px 0;
+    position: fixed;
+    right: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.left-section {
+    align-items: center;
+    display: flex;
+}
+
+.hamburger-menu {
+    aspect-ratio: 1;
+    cursor: pointer;
+    margin: 0 24px 0 24px;
+    width: 24px;
+}
+
+.youtube-logo {
+    aspect-ratio: 1;
+    cursor: pointer;
+    width: 90px;
+}
+
+.middle-section {
+    align-items: center;
+    display: flex;
+    flex: 1;
+    margin: 0 0 0 65px;
+    max-width: 470px;
+}
+
+.search-bar {
+    border: 1px solid rgb(204, 204, 204);
+    border-radius: 2px;
+    box-shadow: inset 0px 1px 2px rgba(0, 0, 0, 0.05);
+    flex: 1;
+    font-size: 16px;
+    height: 40px;
+    width: 0;
+}
+
+.search-bar::placeholder {
+    font-size: 16px;
+    padding: 0 0 0 10px;
+}
+
+.search-button {
+    align-items: center;
+    background-color: rgb(240, 240, 240);
+    border: 1px solid rgb(204, 204, 204);
+    cursor: pointer;
+    display: flex;
+    height: 40px;
+    justify-content: center;
+    margin: 0 10px 0 -1px;
+    width: 64px;
+}
+
+.search-button,
+ .voice-search-button,
+  .upload-container,
+  .app-container,
+  .notification-container {
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.search-button .tooltip,
+ .voice-search-button .tooltip,
+ .upload-container .tooltip,
+ .app-container .tooltip,
+ .notification-container .tooltip {
+    background-color: gray;
+    border-radius: 2px;
+    bottom: -30px;
+    color: white;
+    font-size: 12px;
+    opacity: 0;
+    padding: 4px 8px 4px 8px;
+    pointer-events: none;
+    position: absolute;
+    transition: opacity 0.15;
+    white-space: nowrap;
+}
+
+.search-button:hover .tooltip,
+.voice-search-button:hover .tooltip,
+.upload-container:hover .tooltip,
+.app-container:hover .tooltip,
+.notification-container:hover .tooltip {
+    opacity: 1;
+}
+
+.search-button img {
+    height: 25px;
+}
+
+.voice-search-button {
+    aspect-ratio: 1;
+    cursor: pointer;
+    background-color: rgb(245, 245, 245);
+    border: none;
+    border-radius: 20px;
+    width: 40px;
+}
+
+.voice-search-button img {
+    height: 24px;
+}
+
+.right-section {
+    align-items: center;
+    display: flex;
+    flex-shrink: 0;
+    justify-content: space-between;
+    margin: 0 20px 0 0;
+    width: 180px;
+}
+
+.upload-icon {
+    cursor: pointer;
+    height: 24px;
+}
+
+.apps-icon {
+    cursor: pointer;
+    height: 24px;
+}
+
+.notification-icon {
+    cursor: pointer;
+    height: 24px;
+}
+
+.notification.container {
+    position: relative;
+}
+
+.notification-count {
+    background-color: rgb(197, 9, 9);
+    border: none;
+    border-radius: 20px;
+    font-size: 10px;
+    right: -2px;
+    color: white;
+    padding: 2px 5px 2px 5px;
+    position: absolute;
+    top: -2px;
+}
+
+.current-user-picture {
+    border-radius: 16px;
+    cursor: pointer;
+    height: 32px;
+}

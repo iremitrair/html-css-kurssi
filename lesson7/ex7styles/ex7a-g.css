@@ -1,0 +1,114 @@
+button {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+img {
+    margin: 0 10px 0 10px;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 0 0 0;
+}
+
+::placeholder {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.width {
+    border-radius: 15px;
+    width: 200px;
+}
+
+.square {
+    height: 142px;
+    object-fit: cover;
+    width: 142px;
+}
+
+.circle {
+    border-radius: 142px;
+    height: 142px;
+    object-fit: cover;
+    width: 142px;
+}
+
+.rounded-input {
+    border: 1px solid;
+    border-color: rgb(191, 189, 189);
+    border-radius: 5px;
+    height: 30px;
+    margin: 0 0 10px 0;
+    padding: 0px 10px;
+}
+
+.shadow-input {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 1px 1px 2px 1px rgb(175, 175, 175);
+    height: 30px;
+    margin: 0 0 20px 0;
+    padding: 0 0 0 10px;
+    width: 600px;
+}
+
+.linkedin-email {
+    color: rgb(97, 97, 97);
+    font-size: 14px;
+    margin: 0 0 4px 0;
+}
+
+.linkedin-input {
+    border: 2px solid;
+    border-color: rgb(171, 171, 171);
+    border-radius: 5px;
+    height: 25px;
+    margin: 0 0 10px 0;
+    width: 350px;
+}
+
+.linkedin-agreement {
+    color: rgb(97, 97, 97);
+    font-size: 14px;
+    margin: 0 0 10px 0;
+}
+
+.linkedin-button {
+    background-color: rgb(42, 123, 190);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    height: 40px;
+    margin: 0 50px 10px 0;
+    width: 350px;
+}
+
+#twitter-img {
+    height: 50px;
+    margin: 0 0 0 0;
+    vertical-align: middle;
+    width: 50px;
+}
+
+.twitter-input {
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 0 0 5px;
+    vertical-align: middle;
+    width: 200px;
+}
+
+.twitter-input::placeholder {
+    color: rgb(153, 153, 153);
+}
+
+.twitter-button {
+    background-color: rgb(70, 178, 237);
+    border: none;
+    border-radius: 18px;
+    color: white;
+    font-weight: 600;
+    padding: 8px 12px;
+    vertical-align: middle;
+}

@@ -1,0 +1,35 @@
+.sidebar {
+    align-items: center;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    left: 0;
+    padding: 4px 0 0 0;
+    position: fixed;
+    right: 186px;
+    top: 56px;
+    width: 72px;
+    z-index: 2;
+}
+
+.icon-and-text {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    font-size: 10px;
+    height: 74px;
+    justify-content: center;
+    width: 72px;
+}
+
+.sidebar :hover {
+    background-color: lightgray;
+    cursor: pointer;
+}
+
+.icon-and-text img {
+    height: 24px;
+    margin: 0 0 7px 0;
+    width: 24px;
+}

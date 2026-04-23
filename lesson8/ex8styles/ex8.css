@@ -1,0 +1,85 @@
+input {
+    display: block;
+    margin: 0 0 5px 0;
+}
+
+.survey-prompt {
+    display: inline-block;
+    vertical-align: middle;
+    width: 200px;
+}
+
+.google-logo {
+    display: block;
+    height: 75px;
+    margin: 0 0 10px 190px;
+}
+
+.shadow-input {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 1px 1px 5px 1px rgb(209, 209, 209);
+    height: 35px;
+    margin: 0 0 20px 0;
+    padding: 0 0 0 10px;
+    width: 600px;
+}
+
+.firstname-input, .lastname-input, .email-input {
+    border: 1px solid;
+    border-color: rgb(181, 181, 181);
+    border-radius: 10px;
+    padding: 8px 10px;
+}
+
+.firstname-input, .lastname-input {
+    display: inline-block;
+    width: 100px;
+}
+
+.email-input {
+    width: 226px;
+}
+
+.signup-button {
+    background-color: rgb(45, 115, 237);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    padding: 10px 10px;
+    margin: 0 0 40px 0;
+    width: 246px;
+}
+
+.ride-prompt {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    margin: 0 0 25px 0;
+}
+
+.ride-input {
+    background-color: rgb(240, 240, 240);
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0 0 6px 0;
+    padding: 12px 20px;
+    width: 350px;
+}
+
+.now-button, .later-button {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px 0 0 0;
+}
+
+.now-button {
+    background-color: rgb(29, 29, 29);
+    border: none;
+    color: white;
+    padding: 12px 20px;
+    margin: 0 12px 6px 0;
+}
+
+.later-button {
+    border: none;
+    padding: 12px 20px;
+}

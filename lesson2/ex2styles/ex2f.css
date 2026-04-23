@@ -1,0 +1,28 @@
+a {
+    color: rgb(0, 113, 133)
+}
+
+.item {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.stock {
+    color: rgb(0, 118, 0);
+}
+
+.cart-button {
+    background-color: rgb(255, 216, 20);
+    border: none;
+    border-radius: 14px;
+    height: 28px;
+    width: 100px;
+}
+
+.buy-button {
+    background-color: rgb(255, 164, 28);
+    border: none;
+    border-radius: 14px;
+    height: 28px;
+    width: 100px;
+}
